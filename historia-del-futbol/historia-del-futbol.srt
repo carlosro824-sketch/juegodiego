@@ -1,139 +1,135 @@
 1
-00:00:00,750 --> 00:00:02,490
+00:00:00,830 --> 00:00:02,240
 ¿Quién inventó el futbol?
 
 2
-00:00:02,630 --> 00:00:05,300
+00:00:02,340 --> 00:00:05,320
 La respuesta empieza hace miles de años.
 
 3
-00:00:06,345 --> 00:00:07,735
-En la antigua China,
+00:00:06,295 --> 00:00:08,905
+En China, los soldados jugaban cuju:
 
 4
-00:00:07,815 --> 00:00:09,715
-los soldados jugaban cuju:
-
-5
-00:00:09,715 --> 00:00:11,965
+00:00:08,915 --> 00:00:11,005
 pateaban una pelota de cuero hasta meterla
 
-6
-00:00:11,965 --> 00:00:12,935
+5
+00:00:11,005 --> 00:00:11,875
 en una red.
 
+6
+00:00:13,567 --> 00:00:15,677
+En Mesoamérica existía otro juego,
+
 7
-00:00:15,435 --> 00:00:18,545
-En Mesoamérica existía otro juego de pelota,
+00:00:15,677 --> 00:00:16,927
+aún más antiguo.
 
 8
-00:00:18,655 --> 00:00:20,275
-todavía más antiguo.
-
-9
-00:00:20,435 --> 00:00:23,085
+00:00:17,027 --> 00:00:19,447
 Golpeaban una bola de hule con la cadera.
 
-10
-00:00:24,516 --> 00:00:26,056
+9
+00:00:20,840 --> 00:00:22,240
 En la Inglaterra medieval,
 
-11
-00:00:26,056 --> 00:00:28,546
+10
+00:00:22,240 --> 00:00:24,550
 pueblos enteros se peleaban por un balón.
 
-12
-00:00:28,666 --> 00:00:31,476
-Era tan caótico, que en 1314
+11
+00:00:24,630 --> 00:00:26,910
+Era tan caótico que en 1314
 
-13
-00:00:31,476 --> 00:00:33,246
+12
+00:00:26,910 --> 00:00:28,500
 lo prohibieron en Londres.
 
-14
-00:00:35,415 --> 00:00:36,985
+13
+00:00:29,931 --> 00:00:31,181
 En el siglo XIX,
 
+14
+00:00:31,181 --> 00:00:33,421
+las escuelas inglesas lo hicieron deporte.
+
 15
-00:00:37,115 --> 00:00:40,195
-las escuelas inglesas lo convirtieron en deporte.
+00:00:33,511 --> 00:00:36,241
+El problema: cada una tenía sus reglas.
 
 16
-00:00:40,305 --> 00:00:43,895
-El problema: cada una tenía sus propias reglas.
+00:00:37,204 --> 00:00:39,884
+Hasta que en octubre de 1863,
 
 17
-00:00:46,305 --> 00:00:50,055
-Hasta que el 26 de octubre de 1863,
+00:00:39,884 --> 00:00:42,154
+varios clubes se reunieron en una taberna
 
 18
-00:00:50,175 --> 00:00:53,335
-varios clubes se reunieron en una taberna de Londres,
+00:00:42,154 --> 00:00:44,724
+de Londres y fundaron la Asociación de Futbol.
 
 19
-00:00:53,405 --> 00:00:55,775
-y fundaron la Asociación de Futbol.
-
-20
-00:00:55,895 --> 00:00:58,055
+00:00:44,854 --> 00:00:46,764
 ¡Así nació el futbol moderno!
 
-21
-00:00:59,052 --> 00:01:01,932
+20
+00:00:48,113 --> 00:00:50,903
 La gran regla: prohibido correr con el balón
 
-22
-00:01:01,932 --> 00:01:02,872
+21
+00:00:50,903 --> 00:00:51,823
 en las manos.
 
+22
+00:00:51,953 --> 00:00:54,153
+Quienes no aceptaron tomaron otro camino:
+
 23
-00:01:02,972 --> 00:01:05,062
-Quienes no estuvieron de acuerdo,
+00:00:54,153 --> 00:00:55,073
+el rugby.
 
 24
-00:01:05,132 --> 00:01:07,492
-siguieron otro camino: el rugby.
-
-25
-00:01:09,941 --> 00:01:13,641
+00:00:57,214 --> 00:01:00,854
 En 1872, Escocia e Inglaterra jugaron
 
-26
-00:01:13,641 --> 00:01:16,421
+25
+00:01:00,854 --> 00:01:03,454
 el primer partido oficial entre selecciones.
 
-27
-00:01:16,521 --> 00:01:17,941
+26
+00:01:03,484 --> 00:01:05,214
 Terminó cero a cero.
 
+27
+00:01:06,295 --> 00:01:08,855
+Después, marineros y obreros británicos llevaron
+
 28
-00:01:19,052 --> 00:01:22,942
-Después, marineros, obreros y comerciantes británicos
+00:01:08,855 --> 00:01:10,125
+el balón por el mundo.
 
 29
-00:01:22,942 --> 00:01:25,122
-llevaron el balón por todo el mundo.
-
-30
-00:01:26,325 --> 00:01:28,995
+00:01:11,749 --> 00:01:14,459
 En 1904 nació la FIFA.
 
+30
+00:01:14,609 --> 00:01:17,779
+Y en 1930, Uruguay organizó y ganó
+
 31
-00:01:29,115 --> 00:01:32,495
-Y en 1930, Uruguay organizó,
+00:01:17,779 --> 00:01:18,909
+el primer Mundial.
 
 32
-00:01:32,695 --> 00:01:34,855
-y ganó, el primer Mundial.
+00:01:20,840 --> 00:01:23,150
+Así, un juego milenario es hoy
 
 33
-00:01:37,244 --> 00:01:39,504
-Así, un juego de miles de años
+00:01:23,150 --> 00:01:25,350
+el deporte más popular del planeta.
 
 34
-00:01:39,504 --> 00:01:42,604
-se convirtió en el deporte más popular del planeta.
-
-35
-00:01:42,684 --> 00:01:45,654
-Y todo empezó, pateando una pelota.
+00:01:25,490 --> 00:01:27,530
+Y todo empezó pateando una pelota.
