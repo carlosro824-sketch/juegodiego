@@ -17,7 +17,7 @@ const bed = (g, id, o = {}) => Genre.play(g, { clock, from: bars[id][0] + (o.des
 const mel = (id, str, fn, g, { cada = 2, bar0 = 0, wet = 0.4, pan = 0 } = {}) => { const [a, b] = bars[id], ns = str.split(' '); const tot = (b - a - bar0) * 4 * cada; for (let i = 0; i < tot; i++) { const n = ns[i % ns.length]; if (n === '-') continue; put(lead, fn(m(n), i), T(a + bar0, i / cada), g, pan, wet); } };
 
 // intro: caja de música y un reloj que retrocede
-mel('intro', 'E5 G5 C6 B5 G5 E5 D5 G5', (n) => I.musicBox(n), 0.2, { cada: 2 });
+mel('intro', 'E5 G5 C6 B5 G5 E5 D5 G5', (n) => I.musicBox(n), 0.1, { cada: 2 });
 bed('orchestral', 'intro', { gain: 0.45, drums: false });
 for (let t = ev.atras; t < S.intro[1] - 0.05; t += BEAT / 2) put(fx, I.woodTick(1 + (t - ev.atras) * 0.2), t, 0.28);
 // China: pentatónica en cuerda pulsada
@@ -85,10 +85,10 @@ publico(ev.uru + 0.2, S.mundial[1], 0.3); publico(ev.gana, S.mundial[1], 0.5);
 const voz = bus(), hp = new OnePole();
 for (const v of sc.vo) { const x = Voice.decode(path.join(__dirname, 'voz', v.id + '.wav')); let s = 0, c = 0; for (const y of x) if (Math.abs(y) > 0.01) { s += y * y; c++; } const g = 0.13 / Math.sqrt(s / c); for (let i = 0; i < x.length; i++) x[i] = hp.hp(x[i] * g, 90); voz.addMono(x, v.at, 1); }
 MIX.sidechain([buses.pad, buses.keys], kicks, { depth: 0.4 });
-MIX.duck([buses.drums, buses.bass, buses.pad, buses.keys, lead, gente], voz, { depth: 0.62 });
+MIX.duck([buses.drums, buses.bass, buses.pad, buses.keys, lead, gente], voz, { depth: 0.68 });
 MIX.duck([fx], voz, { depth: 0.3 });
 const stems = { ...buses, lead, fx, gente, voz, verb: reverb(verb, { room: 0.72, damp: 0.4 }) };
-const GAIN = { drums: 0.7, bass: 0.6, pad: 0.8, keys: 0.8, lead: 0.8, fx: 0.75, gente: 1.5, voz: 2, verb: 0.35 };
+const GAIN = { drums: 0.7, bass: 0.6, pad: 0.8, keys: 0.8, lead: 0.8, fx: 0.75, gente: 1.5, voz: 2.2, verb: 0.35 };
 const mix = MIX.mixdown(stems, GAIN, { stemDir: process.env.STEMS ? path.join(__dirname, 'out') : null });
 MIX.highpass(mix, 28); MIX.fadeOut(mix, DURATION - 1, DURATION);
 const res = MIX.master(mix, 0.8, undefined, { lufs: -14 });

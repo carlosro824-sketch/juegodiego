@@ -78,7 +78,7 @@
   };
   const reglas = ['¡Con las manos!', '¡Sin manos!', '¡Vale patear!', '¡Somos 20!'].map((text, i) => ({ text, t: q(dice('escuelas', 'escuelas')) + i * BEAT * 3 }));
   const destinos = [['Bilbao', -2.93, 43.26], ['Buenos Aires', -58.4, -34.6], ['Pachuca', -98.7, 20.1], ['São Paulo', -46.6, -23.5], ['Calcuta', 88.4, 22.6], ['Johannesburgo', 28, -26.2], ['Sídney', 151.2, -33.9]]
-    .map(([n, lon, lat], i) => ({ n, lon, lat, t0: T(0, Math.round((S.mundo[0] - T(0)) / BEAT) + 1 + i * 1.5), t: T(0, Math.round((S.mundo[0] - T(0)) / BEAT) + 3 + i * 1.5) }));
+    .map(([n, lon, lat], i) => ({ n, lon, lat, t0: T(0, Math.round((S.mundo[0] - T(0)) / BEAT) + 1 + i), t: T(0, Math.round((S.mundo[0] - T(0)) / BEAT) + 3 + i) }));
 
   const names = ['C', 'G', 'Am', 'F'];
   const { chords, chordAt } = makeChords(clock, {

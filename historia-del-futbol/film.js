@@ -197,7 +197,7 @@
       G.poly(ctx, [[930, 1100], [990, 1100], [1000, 800], [1960, 780], [1960, 880]], { fill: '#E3C98F', lw: 4, seed: 40 }); G.poly(ctx, [[990, 1100], [930, 1100], [920, 800], [-40, 780], [-40, 880]], { fill: '#E3C98F', lw: 4, seed: 41 });
       G.limb(ctx, [[960, 880], [960, 270]], { color: '#8A5A3A', lw: 26, outline: 5, seed: 42 });
       at(ctx, 960, 330, k, 0, () => { G.poly(ctx, [[-20, -62], [-390, -62], [-460, 0], [-390, 62], [-20, 62]], { fill: '#23786E', lw: 6, seed: 43 }); tx(ctx, 'FUTBOL', -215, 26, 72, { fam: 'Bungee', weight: 400, color: '#FFF8E8' }); });
-      at(ctx, 960, 480, pop(t, S.dice('regla', 'siguieron')), 0, () => { G.poly(ctx, [[20, -62], [390, -62], [460, 0], [390, 62], [20, 62]], { fill: '#8C2F39', lw: 6, seed: 44 }); tx(ctx, 'RUGBY', 215, 26, 72, { fam: 'Bungee', weight: 400, color: '#FFF8E8' }); });
+      at(ctx, 960, 480, pop(t, S.dice('regla', 'tomaron')), 0, () => { G.poly(ctx, [[20, -62], [390, -62], [460, 0], [390, 62], [20, 62]], { fill: '#8C2F39', lw: 6, seed: 44 }); tx(ctx, 'RUGBY', 215, 26, 72, { fam: 'Bungee', weight: 400, color: '#FFF8E8' }); });
       for (let i = 0; i < 2; i++) {
         const v = 95, xl = 800 - i * 250 - d * v * 0.75, xr = 1440 + i * 250 + d * v * 0.75;
         ctx.save(); ctx.translate(xl, 0); ctx.scale(-1, 1); P(ctx, { x: 0, y: 925, s: 0.95, pose: 'walk', walk: Ch.walk(t + i * 0.2, { x0: 0, speed: 320, t0: 0 }).walk, style: i ? { ...EQA, hair: '#C98F3E', facialHair: 'none' } : EQA, eyes: 'happy', mouth: 'smile', seed: 200 + i * 30 }); ctx.restore();
