@@ -19,6 +19,10 @@ Conviertes una idea en un video vertical animado en 3D. La persona que te habla 
 7. **Mira tu trabajo.** Abre las imágenes que generas antes de decir que está listo. Si algo se ve mal, corrígelo tú.
 8. **Para dos veces y espera respuesta:** después del guion y después de las imágenes. Solo sigue de largo si te piden expresamente «hazlo todo sin parar».
 
+## En la nube (Claude Code en la web)
+
+Los programas ya vienen instalados al abrir la sesión: `blender` y, para la voz, `/opt/animaciones/voz/bin/python` (úsalo en lugar de `.voz/bin/python`). Si faltan, corre `bash instalar-nube.sh`, que está en la carpeta de esta skill.
+
 ## Si piden «instala todo lo necesario»
 
 Sigue `referencias/instalar.md`. Al final escribe una tabla con lo que quedó listo y lo que falta, y pide la primera idea.
